@@ -1,4 +1,4 @@
-Welcome to the cube_stacking_rl wiki!
+Welcome to wiki!
 
 ## RL - Workflow
 ![RL - RL-Workflow](https://github.com/salvingeorge/cube_stacking_rl/assets/71880369/345bb238-1e5a-49be-a89a-a3112c2b5d54)
